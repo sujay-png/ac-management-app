@@ -1,0 +1,4 @@
+2026/06/01-01:43:43.423 5e7c Reusing MANIFEST C:\Users\SHALOME\AppData\Local\Temp\flutter_tools.48e648ad\flutter_tools_chrome_device.e3c037da\Default\IndexedDB\http_localhost_55452.indexeddb.leveldb/MANIFEST-000001
+2026/06/01-01:43:43.424 5e7c Recovering log #4
+2026/06/01-01:43:43.426 5e7c Reusing old log C:\Users\SHALOME\AppData\Local\Temp\flutter_tools.48e648ad\flutter_tools_chrome_device.e3c037da\Default\IndexedDB\http_localhost_55452.indexeddb.leveldb/000004.log 
+2026/06/01-01:43:43.434 6cac Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
